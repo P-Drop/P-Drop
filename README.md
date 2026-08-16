@@ -1,16 +1,13 @@
-## Hi there 👋
+### Pedro Rincón Fernández
 
-<!--
-**P-Drop/P-Drop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador full-stack. Backend con Node/TypeScript (Express, Prisma) y Python
+(FastAPI, Django); frontend con React. Despliego lo que construyo: Docker, CI/CD
+con GitHub Actions y observabilidad con Prometheus, Grafana y Sentry sobre VPS propia.
 
-Here are some ideas to get you started:
+**Stack:** TypeScript · Python · SQL · Express · FastAPI · Django · React · PostgreSQL
+· Prisma · Docker · GitHub Actions · Prometheus · Grafana · Sentry
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**En producción:** [Solitario Orda](https://baraja.pedrorincon.dev/play) ·
+[API pública y Swagger](https://baraja.pedrorincon.dev/api/docs)
+
+Inglés B2 (LanguageCert) · Campo de Criptana, España · pedrorincon.tec@gmail.com
