@@ -1,4 +1,4 @@
-### Pedro Rincón Fernández
+### Pedro RF
 
 Desarrollador full-stack. Backend con Node/TypeScript (Express, Prisma) y Python
 (FastAPI, Django); frontend con React. Despliego lo que construyo: Docker, CI/CD
